@@ -59,7 +59,7 @@ uzipsa ghcr.io/ericwijesinghe/uzipsa EricWijesinghe/Uzipsa https://raw.githubuse
 EDITIONS_EOF
 )
 # 이 버전의 배포 주소(agent.sh 가 있는 곳). publish-delivery.sh 가 채워 넣어요. 비어 있으면 MALKKEUM_AGENT_FILE 이 필요해요.
-RELEASE_RAW=https://raw.githubusercontent.com/EricWijesinghe/Uzipsa-install/v3.0.1-beta.1
+RELEASE_RAW=https://raw.githubusercontent.com/EricWijesinghe/Uzipsa-install/v3.0.2-beta.2
 # 작업 실행기(agent.sh)의 SHA-256. publish-delivery.sh 가 이 배포본에 맞춰 채워 넣어요. 받은 agent.sh 가 이 지문과 다르면 설치를 멈춰요.
 AGENT_SHA256=0cbd4c95dfac72fcaba4e938d039ae30bd4262751d837c9928f5db3d9fe79163
 # 서명 확인 도구. 버전을 고정하고, 받은 파일의 SHA-256 이 아래와 같을 때만 써요 (cosign_checksums.txt 기준).
